@@ -23,7 +23,7 @@
     </a>
     <nav class="nav__links" aria-label="Main">
       <a href="#about">About</a>
-      <a href="#craft">Craft</a>
+      <a href="#games">Games</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -116,49 +116,44 @@
       </div>
     </section>
 
-    <!-- ============ CRAFT ============ -->
-    <section id="craft" class="section craft">
+    <!-- ============ GAMES ============ -->
+    <section id="games" class="section games">
       <div class="section__head reveal">
         <span class="section__rune">ᛁ</span>
-        <h2>What We Forge</h2>
+        <h2>Our Games</h2>
         <div class="divider"><span></span><svg viewBox="0 0 24 24"><use href="#flake-small" /></svg><span></span></div>
       </div>
 
-      <div class="cards">
-        <article class="card reveal">
-          <div class="card__icon">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M32 6 L52 13 L52 32 C52 46 42 54 32 59 C22 54 12 46 12 32 L12 13 Z" />
-              <path d="M32 18 L32 46 M22 28 L42 28" />
-            </svg>
+      <article class="game reveal">
+        <div class="game__icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <circle cx="30" cy="38" r="18" />
+            <path d="M42 24 L47 19" />
+            <path d="M47 19 C50 15 54 15 56 12" />
+            <path d="M56 6 L56 9 M60 12 L57 12 M59 8 L57 10" />
+            <path d="M22 34 A9 9 0 0 1 28 28" />
+          </svg>
+        </div>
+        <div class="game__body">
+          <p class="game__genre">Arcade · Reflex · Android</p>
+          <h3>TicTacBoom</h3>
+          <p>
+            Tick, tock... BOOM? Every level is a ticking bomb, and you have only a few
+            seconds to defuse it. Cut the red wire, pull the lever, crack the keypad
+            code and stop the countdown before it hits zero.
+          </p>
+          <ul class="game__features">
+            <li>15 bomb modules, each with easy, medium and hard versions</li>
+            <li>Three difficulty modes and endless levels that keep getting faster</li>
+            <li>Score bonuses for fast defuses and PERFECT runs</li>
+            <li>Unlockable backgrounds, in English and Vietnamese</li>
+          </ul>
+          <div class="game__actions">
+            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=io.github.rangersguild" target="_blank" rel="noopener">Get it on Google Play</a>
+            <a class="btn btn--ghost" href="https://cryokysi.github.io/privacy_policy/tictacboom_privacy_policy.html">Privacy Policy</a>
           </div>
-          <h3>Knightly Tales</h3>
-          <p>Stories of oaths, honor and sacrifice, told through tight combat and
-            quiet, hand-written moments.</p>
-        </article>
-
-        <article class="card reveal">
-          <div class="card__icon">
-            <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#flake" transform="translate(32 32) scale(0.42)" /></svg>
-          </div>
-          <h3>Ice Magic</h3>
-          <p>Spell systems built around frost: freeze, shatter, shape. Every
-            crystal can be a weapon, a bridge or a puzzle.</p>
-        </article>
-
-        <article class="card reveal">
-          <div class="card__icon">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M6 52 L22 26 L30 36 L40 18 L58 52 Z" />
-              <path d="M36 25 L40 18 L44 25" />
-              <path d="M19 31 L22 26 L25 31" />
-            </svg>
-          </div>
-          <h3>Frozen Worlds</h3>
-          <p>Hand-crafted realms of glaciers, ruined keeps and silent forests,
-            designed to be explored at your own pace.</p>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
     <!-- ============ CONTACT ============ -->
@@ -170,51 +165,14 @@
         <p class="section__sub">Partnerships, press, playtests, or just to say hello.</p>
       </div>
 
-      <!-- TODO: replace every [placeholder] below with real contact details -->
       <ul class="contact__list">
         <li>
-          <a class="contact__item" href="mailto:contact@example.com">
+          <a class="contact__item" href="https://github.com/cryokysi" target="_blank" rel="noopener">
             <span class="contact__icon">
-              <svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z" /><path d="M3 6l9 7 9-7" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" /></svg>
             </span>
-            <span class="contact__label">Email</span>
-            <span class="contact__value placeholder">[contact@example.com]</span>
-          </a>
-        </li>
-        <li>
-          <a class="contact__item" href="#" target="_blank" rel="noopener">
-            <span class="contact__icon">
-              <svg viewBox="0 0 24 24"><path d="M5 7c3-2 11-2 14 0l1.5 9c-2 2-4 2.5-5 2.5l-1-2M5 7L3.5 16c2 2 4 2.5 5 2.5l1-2M9 12h.01M15 12h.01" /></svg>
-            </span>
-            <span class="contact__label">Discord</span>
-            <span class="contact__value placeholder">[discord.gg/your-invite]</span>
-          </a>
-        </li>
-        <li>
-          <a class="contact__item" href="#" target="_blank" rel="noopener">
-            <span class="contact__icon">
-              <svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" /></svg>
-            </span>
-            <span class="contact__label">X / Twitter</span>
-            <span class="contact__value placeholder">[@your_handle]</span>
-          </a>
-        </li>
-        <li>
-          <a class="contact__item" href="#" target="_blank" rel="noopener">
-            <span class="contact__icon">
-              <svg viewBox="0 0 24 24"><path d="M4 8l2-4h12l2 4v2H4zM5 10v10h14V10M10 20v-5h4v5" /></svg>
-            </span>
-            <span class="contact__label">itch.io</span>
-            <span class="contact__value placeholder">[yourname.itch.io]</span>
-          </a>
-        </li>
-        <li>
-          <a class="contact__item" href="#" target="_blank" rel="noopener">
-            <span class="contact__icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><circle cx="15" cy="10" r="2.5" /><path d="M3.5 14l6 2.5M9.5 16.5a2 2 0 1 0 0-.01" /></svg>
-            </span>
-            <span class="contact__label">Steam</span>
-            <span class="contact__value placeholder">[store.steampowered.com/developer/...]</span>
+            <span class="contact__label">GitHub</span>
+            <span class="contact__value">github.com/cryokysi</span>
           </a>
         </li>
       </ul>
