@@ -480,6 +480,79 @@ main, .nav, .footer { position: relative; z-index: 1; }
 
 .card p { margin: 0; font-size: 0.97rem; color: var(--frost-300); }
 
+/* ---------- Games ---------- */
+.game {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 32px;
+  align-items: start;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 34px;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(24, 40, 58, 0.65), rgba(11, 20, 32, 0.65));
+  border: 1px solid rgba(143, 179, 199, 0.14);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.game__icon {
+  width: 140px; height: 140px;
+  display: grid;
+  place-items: center;
+  border-radius: 28px;
+  background: radial-gradient(circle, rgba(159, 207, 216, 0.16), transparent 70%);
+  border: 1px solid rgba(143, 179, 199, 0.3);
+  color: var(--frost-100);
+}
+
+.game__icon svg {
+  width: 84px; height: 84px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.game__genre {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--steel-400);
+}
+
+.game h3 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3.4vw, 2.1rem);
+  letter-spacing: 0.08em;
+  color: var(--frost-100);
+}
+
+.game p { margin: 0 0 14px; color: var(--frost-200); }
+
+.game__features {
+  margin: 0 0 24px;
+  padding-left: 20px;
+  color: var(--frost-300);
+  font-size: 0.97rem;
+}
+
+.game__features li { margin: 4px 0; }
+.game__features li::marker { color: var(--ice-glow); }
+
+.game__actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+@media (max-width: 680px) {
+  .game { grid-template-columns: 1fr; padding: 28px 22px; text-align: left; }
+  .game__icon { width: 96px; height: 96px; border-radius: 22px; }
+  .game__icon svg { width: 60px; height: 60px; }
+}
+
 /* ---------- Contact ---------- */
 .contact__list {
   list-style: none;
